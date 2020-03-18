@@ -17,4 +17,4 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 7. Jika nomor versi muncul maka itu artinya nodejs dan npm sudah siap digunakan.
 
 **Hasil Installasi**
-
+![NODE JS TEKWEB](https://user-images.githubusercontent.com/62319813/76926936-3d79b100-6910-11ea-85de-96213cc43e5d.PNG)
