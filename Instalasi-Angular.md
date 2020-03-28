@@ -1,4 +1,4 @@
-INSTALASI ANGULAR
+**INSTALASI ANGULAR**
 
 1. Langkah pertama adalah dengan membuka cmd pada laptop/ komputer.
 2. Kemudian tuliskan (npm install -g @angular/cli) , terus di enter. kemudian tunggu prosesnya.
