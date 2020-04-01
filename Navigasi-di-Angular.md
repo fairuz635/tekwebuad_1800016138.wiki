@@ -23,6 +23,8 @@
 7. Jika berhasil maka hasilnya akan seperti ini.
 ![image](https://user-images.githubusercontent.com/62319813/78132420-e9f67f80-7446-11ea-8d99-664d8ca35851.png)
 
-8.
+8. Kemudian buatlah halaman baru lainnya yang di butuhkan, dengan cara seperti yang di atas.
+
+9. langkah terakhir adalah memindahkan project yang sudah jadi kedalam github.
 
 
