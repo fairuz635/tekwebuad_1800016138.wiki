@@ -8,5 +8,21 @@
 3. Langkah selanjutya adalah menambahkan file baru supaya kita bisa membuat navigasi ke halaman yang baru. Buka Git bash pada folder project nya, kemudian tuliskan seperti gambar yang dibawah ini.
 ![image](https://user-images.githubusercontent.com/62319813/78129506-ea404c00-7441-11ea-86cf-891653bf625c.png)
 
-4. setelah itu cek di sublimetext apakah file baru tersebut sudah mncul apa belum.
+4. Setelah itu cek di sublimetext apakah file baru tersebut sudah muncul apa belum.
 ![1](https://user-images.githubusercontent.com/62319813/78129747-486d2f00-7442-11ea-9f21-f6f1e577891b.PNG)
+
+5. Jika sudah muncul, kemudian adalah membuka (app-routing.module.ts) dan isikan objek dan component nya.
+![2](https://user-images.githubusercontent.com/62319813/78131846-eb737800-7445-11ea-92d4-d0e45c55aaeb.PNG)
+
+6. Kemudian membuat routerlink untuk mengarahkan ke halaman masing-masing.
+![3](https://user-images.githubusercontent.com/62319813/78132124-6046b200-7446-11ea-8563-932e106d7a4c.PNG)
+
+6. Sebelumnya kita mengubah isi dari (praktikum3.component.html) terlebih dahulu seperti dibawah ini.
+![4](https://user-images.githubusercontent.com/62319813/78132366-cf240b00-7446-11ea-8d73-aee68f099091.PNG)
+
+7. Jika berhasil maka hasilnya akan seperti ini.
+![image](https://user-images.githubusercontent.com/62319813/78132420-e9f67f80-7446-11ea-8d99-664d8ca35851.png)
+
+8.
+
+
