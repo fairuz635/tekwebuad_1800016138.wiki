@@ -32,6 +32,8 @@
 ![5](https://user-images.githubusercontent.com/62319813/78136200-6b511080-744d-11ea-9786-e8c385084006.PNG)
 ![image](https://user-images.githubusercontent.com/62319813/78136315-96d3fb00-744d-11ea-8fe8-d37e3ebfb981.png)
 
-10. langkah terakhir adalah memindahkan project yang sudah jadi kedalam github,
+10. langkah terakhir adalah memindahkan project yang sudah jadi kedalam github.
+![image](https://user-images.githubusercontent.com/62319813/78145785-832f9100-745b-11ea-9b50-d0e95bd4363f.png)
+
 
 
