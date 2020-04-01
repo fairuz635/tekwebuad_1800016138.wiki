@@ -25,6 +25,7 @@
 
 8. Membuat routinglink kembali.
 ![6](https://user-images.githubusercontent.com/62319813/78142594-495c8b80-7457-11ea-8295-11de29d383d2.PNG)
+![7](https://user-images.githubusercontent.com/62319813/78142761-8cb6fa00-7457-11ea-9901-3ac81eb84938.PNG)
 
 9. Kemudian buatlah halaman baru lainnya yang di butuhkan, dengan cara seperti yang di atas. Jika sudah maka akan seperti ini.
 ![image](https://user-images.githubusercontent.com/62319813/78136488-e31f3b00-744d-11ea-9531-7709ea049fc6.png)
