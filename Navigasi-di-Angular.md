@@ -24,6 +24,7 @@
 ![image](https://user-images.githubusercontent.com/62319813/78132420-e9f67f80-7446-11ea-8d99-664d8ca35851.png)
 
 8. Kemudian buatlah halaman baru lainnya yang di butuhkan, dengan cara seperti yang di atas. Jika sudah maka akan seperti ini.
+![image](https://user-images.githubusercontent.com/62319813/78136488-e31f3b00-744d-11ea-9531-7709ea049fc6.png)
 ![5](https://user-images.githubusercontent.com/62319813/78136200-6b511080-744d-11ea-9786-e8c385084006.PNG)
 ![image](https://user-images.githubusercontent.com/62319813/78136315-96d3fb00-744d-11ea-8fe8-d37e3ebfb981.png)
 
